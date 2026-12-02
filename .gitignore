@@ -29,6 +29,7 @@ terraform.tfvars
 *.tfstate
 *.tfstate.*
 .terraform/
+backend.hcl
 # Keep .terraform.lock.hcl committed to pin provider versions
 
 # Docker

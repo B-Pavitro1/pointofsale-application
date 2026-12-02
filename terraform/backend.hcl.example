@@ -1,0 +1,10 @@
+# Copy this file to backend.hcl and replace values with the output from `terraform/bootstrap`:
+#   cd terraform/bootstrap && terraform output -raw backend_config > ../backend.hcl
+# Then uncomment the `backend "s3" {}` block in terraform/versions.tf and run:
+#   terraform init -migrate-state -backend-config=backend.hcl
+
+bucket         = "pos-terraform-state-<AWS_ACCOUNT_ID>-shared"
+key            = "pos-app/dev/terraform.tfstate"
+region         = "ap-southeast-2"
+dynamodb_table = "pos-terraform-locks-shared"
+encrypt        = true

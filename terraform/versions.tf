@@ -6,6 +6,9 @@ terraform {
       version = "~> 5.0"
     }
   }
+
+  # Uncomment after provisioning S3 & DynamoDB via `terraform/bootstrap`:
+  # backend "s3" {}
 }
 
 provider "aws" {
